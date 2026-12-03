@@ -11,33 +11,33 @@
       "description": "Author Abby Apps and Reports — includes the Abby CLI; no separate CLI installation required — wired to https://stg.abby.am — macOS (Apple Silicon)",
       "name": "abbycli-mac",
       "source": {
-        "sha256": "aae3db60bc42fadef63c3e87e9a7f2cb639fa83235391ec07988ffaedbf2e693",
+        "sha256": "465c92fd8b9d46cd7a629055715bda711eae1440deedbea4e21e21676cbe42b0",
         "source": "archive",
-        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v1.0.0-stg.85/abbycli-mac-plugin-1.0.0-stg.85.zip"
+        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v1.0.0-stg.86/abbycli-mac-plugin-1.0.0-stg.86.zip"
       },
-      "version": "1.0.0-stg.85"
+      "version": "1.0.0-stg.86"
     },
     {
       "category": "development",
       "description": "Author Abby Apps and Reports — includes the Abby CLI; no separate CLI installation required — wired to https://stg.abby.am — Linux (x64 + ARM64)",
       "name": "abbycli-linux",
       "source": {
-        "sha256": "03a1f946c5eb5aa1038eeb54136d564177783eb3a84c40f1c9d522fd99dc5102",
+        "sha256": "ad34bd9268f0ee0d5db915ae9e7de1510951c398eacd9eb8d8faba5b362bed78",
         "source": "archive",
-        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v1.0.0-stg.85/abbycli-linux-plugin-1.0.0-stg.85.zip"
+        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v1.0.0-stg.86/abbycli-linux-plugin-1.0.0-stg.86.zip"
       },
-      "version": "1.0.0-stg.85"
+      "version": "1.0.0-stg.86"
     },
     {
       "category": "development",
       "description": "Author Abby Apps and Reports — includes the Abby CLI; no separate CLI installation required — wired to https://stg.abby.am — Windows (x64)",
       "name": "abbycli-windows",
       "source": {
-        "sha256": "2e00b6a5586cf8af806442c4e43e414c2ae54e088c343d2b9ee0f6f14ce0a716",
+        "sha256": "64678fcb816203e715053523331fac10011f5090a7272ab8e70f78e637b55947",
         "source": "archive",
-        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v1.0.0-stg.85/abbycli-windows-plugin-1.0.0-stg.85.zip"
+        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v1.0.0-stg.86/abbycli-windows-plugin-1.0.0-stg.86.zip"
       },
-      "version": "1.0.0-stg.85"
+      "version": "1.0.0-stg.86"
     }
   ]
 }
