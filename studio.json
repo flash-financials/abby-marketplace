@@ -1,7 +1,7 @@
 {
   "name": "abby-studio",
-  "version": "1.0.4",
-  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.0.4/AbbyStudioSetup-1.0.4.exe",
-  "sha256": "25139d858884b6744cb0677b4366f97cc8de2e870533e91078a9d5838955225b",
-  "notes": "Abby Studio 1.0.4"
+  "version": "1.1.1",
+  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.1/AbbyStudioSetup-1.1.1.exe",
+  "sha256": "6a0d1dbddda2e272f9eaa08b8d152896a2f700bea0ae5587726fbd7ec2ff55b3",
+  "notes": "Abby Studio 1.1.1"
 }
