@@ -1,7 +1,17 @@
 {
   "name": "abby-studio",
-  "version": "1.1.1",
-  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.1/AbbyStudioSetup-1.1.1.exe",
-  "sha256": "6a0d1dbddda2e272f9eaa08b8d152896a2f700bea0ae5587726fbd7ec2ff55b3",
-  "notes": "Abby Studio 1.1.1"
+  "version": "1.1.2",
+  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.2/AbbyStudioSetup-1.1.2.exe",
+  "sha256": "5d64b44aeff7740d7bb00496b894a672121375d46968eba43664faa2a549e87c",
+  "notes": "Abby Studio 1.1.2",
+  "downloads": {
+    "darwin-arm64": {
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.2/AbbyStudio-1.1.2-macos-arm64.zip",
+      "sha256": "78f46ab005a15626756aea49605a2094b67676029b2314409eab8a29d46da10c"
+    },
+    "darwin-amd64": {
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.2/AbbyStudio-1.1.2-macos-x64.zip",
+      "sha256": "29de7ebbe8f4b7ebfb7d98afb50d622f3c4a7bd591e627c71afbd52f7a7f7752"
+    }
+  }
 }
