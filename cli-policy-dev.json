@@ -1,6 +1,6 @@
 {
   "name": "abby-dev",
-  "latest": "v1.2.0",
-  "disabled": ["v0.9.0"],
+  "latest": "v0.9.0",
+  "disabled": [],
   "downloadBase": "https://github.com/flash-financials/abby-marketplace/releases/download"
 }
