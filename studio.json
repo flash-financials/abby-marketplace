@@ -1,17 +1,18 @@
 {
   "name": "abby-studio",
-  "version": "1.1.2",
-  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.2/AbbyStudioSetup-1.1.2.exe",
-  "sha256": "5d64b44aeff7740d7bb00496b894a672121375d46968eba43664faa2a549e87c",
-  "notes": "Abby Studio 1.1.2",
+  "version": "1.2.2",
+  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.2.2/AbbyStudioSetup-1.2.2.exe",
+  "sha256": "e0871faea09110393ce3a86a5b167b2e392b79f0df9a88203d908173441e46bf",
+  "notes": "Abby Studio 1.2.2",
   "downloads": {
     "darwin-arm64": {
-      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.2/AbbyStudio-1.1.2-macos-arm64.zip",
-      "sha256": "78f46ab005a15626756aea49605a2094b67676029b2314409eab8a29d46da10c"
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.2.2/AbbyStudio-1.2.2-macos-arm64.zip",
+      "sha256": "53bf81b35a3f64d94e12dc50bd9014c6fbe477aa486f135a92ee8537ae37691f"
     },
     "darwin-amd64": {
-      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.1.2/AbbyStudio-1.1.2-macos-x64.zip",
-      "sha256": "29de7ebbe8f4b7ebfb7d98afb50d622f3c4a7bd591e627c71afbd52f7a7f7752"
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.2.2/AbbyStudio-1.2.2-macos-x64.zip",
+      "sha256": "8d276fe5888f3b80db857d3357422ff9375997d0606d7cc2c6b6c98479db0876"
     }
-  }
+  },
+  "selfUpdate": false
 }
