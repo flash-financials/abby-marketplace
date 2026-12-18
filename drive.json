@@ -1,7 +1,8 @@
 {
   "name": "abby-drive",
-  "version": "1.2.1",
-  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v1.2.1/AbbyDriveSetup-1.2.1.exe",
-  "sha256": "4d86b8d177d040dfa32780f2e6bc21600862ab256fd0c976233ff71019265725",
-  "notes": "Abby Drive 1.2.1"
+  "version": "1.2.2",
+  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v1.2.2/AbbyDriveSetup-1.2.2.exe",
+  "sha256": "13c44d7995ecf6883d3e309f1b36f1f398c28b116bef42164710898b3287be5a",
+  "notes": "Abby Drive 1.2.2",
+  "selfUpdate": true
 }
