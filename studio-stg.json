@@ -1,17 +1,19 @@
 {
   "name": "abby-studio-stg",
-  "version": "1.2.2-stg.21",
-  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.2.2-stg.21/AbbyStudioSetup-1.2.2-stg.21.exe",
-  "sha256": "362c9d62eea7d976befb4bcf511ce73a5d5b42cba52d64360eb92c64fb0c14f6",
-  "notes": "Abby Studio 1.2.2-stg.21",
+  "version": "2.0.1-stg.22",
+  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v2.0.1-stg.22/AbbyStudioSetup-2.0.1-stg.22.exe",
+  "sha256": "8b925dfe4682b6b5c3916d2ef7390c8d49e27d3e011e095fa555cfaa1ea2593a",
+  "notes": "Abby Studio 2.0.1-stg.22",
   "downloads": {
     "darwin-arm64": {
-      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.2.2-stg.21/AbbyStudio-1.2.2-stg.21-macos-arm64.zip",
-      "sha256": "394881695f7103ab3e66e1bc1b7892970d7311a8cafe17696801e50832389a09"
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v2.0.1-stg.22/AbbyStudio-2.0.1-stg.22-macos-arm64.zip",
+      "sha256": "b707547d8e5e1086ddc3a7aa573bcb916f9acefe72cf08c7adca30d0cf0cc2e4",
+      "selfUpdate": false
     },
     "darwin-amd64": {
-      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v1.2.2-stg.21/AbbyStudio-1.2.2-stg.21-macos-x64.zip",
-      "sha256": "38f5920b182313746030af8f731ae44507a4333ed498a2db3e4ed008cd0ae365"
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v2.0.1-stg.22/AbbyStudio-2.0.1-stg.22-macos-x64.zip",
+      "sha256": "474c86a46edf895d7f577df33daa0cb1eb7840bce033b78a628ad11a82eb2483",
+      "selfUpdate": false
     }
   },
   "selfUpdate": true
