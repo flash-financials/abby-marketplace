@@ -1,8 +1,8 @@
 {
   "name": "abby-drive-stg",
-  "version": "2.0.1-stg.28",
-  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v2.0.1-stg.28/AbbyDriveSetup-2.0.1-stg.28.exe",
-  "sha256": "8ac2bc73b40e30683e07551251b0def7e999dde830462fa7ea2bd9ff84454602",
-  "notes": "Abby Drive 2.0.1-stg.28",
+  "version": "2.0.1-stg.30",
+  "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v2.0.1-stg.30/AbbyDriveSetup-2.0.1-stg.30.exe",
+  "sha256": "9f81c3243d95257c35e79e06ad3a8e2447d80ca7dbc52048bb4167a5a589fb88",
+  "notes": "Abby Drive 2.0.1-stg.30",
   "selfUpdate": true
 }
