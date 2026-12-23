@@ -1,8 +1,8 @@
 {
   "name": "abby-drive-stg",
-  "version": "2.0.1-stg.33",
-  "url": "https://download.stg.abby.am/drive/windows-x64/2.0.1-stg.33/AbbyDriveSetup-2.0.1-stg.33.exe",
-  "sha256": "409a6fec9722e649ca876d4bbd53ada85fbe9b38e7f9413f7419d3209481a0f9",
-  "notes": "Abby Drive 2.0.1-stg.33",
+  "version": "2.0.1-stg.34",
+  "url": "https://download.stg.abby.am/drive/windows-x64/2.0.1-stg.34/AbbyDriveSetup-2.0.1-stg.34.exe",
+  "sha256": "fd92a5e297e27af9dde95d30b9a1ed5fa190594005ada871ee1ec18545f0ec0a",
+  "notes": "Abby Drive 2.0.1-stg.34",
   "selfUpdate": true
 }
