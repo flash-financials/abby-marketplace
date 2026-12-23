@@ -1,18 +1,18 @@
 {
   "name": "abby-drive-stg",
-  "version": "2.0.1-stg.34",
-  "url": "https://download.stg.abby.am/drive/windows-x64/2.0.1-stg.34/AbbyDriveSetup-2.0.1-stg.34.exe",
-  "sha256": "fd92a5e297e27af9dde95d30b9a1ed5fa190594005ada871ee1ec18545f0ec0a",
-  "notes": "Abby Drive 2.0.1-stg.34",
+  "version": "2.0.1-stg.35",
+  "url": "https://download.stg.abby.am/drive/windows-x64/2.0.1-stg.35/AbbyDriveSetup-2.0.1-stg.35.exe",
+  "sha256": "028d85e16f144cd1006d6ff0f8c1294524674583e0187c95e99620314c3edc31",
+  "notes": "Abby Drive 2.0.1-stg.35",
   "downloads": {
     "darwin-arm64": {
-      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v2.0.1-stg.34/AbbyDrive-2.0.1-stg.34-macos-universal.zip",
-      "sha256": "7b90a68589617eafd35d763e591daacb82051913fde674c3b920fbe4b83a7549",
+      "url": "https://download.stg.abby.am/drive/macos-universal/2.0.1-stg.35/AbbyDrive-2.0.1-stg.35-macos-universal.zip",
+      "sha256": "1879fa91e933e39e792ac4518099f3d47710ab964c1176bbd754e765b47fa986",
       "selfUpdate": true
     },
     "darwin-amd64": {
-      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v2.0.1-stg.34/AbbyDrive-2.0.1-stg.34-macos-universal.zip",
-      "sha256": "7b90a68589617eafd35d763e591daacb82051913fde674c3b920fbe4b83a7549",
+      "url": "https://download.stg.abby.am/drive/macos-universal/2.0.1-stg.35/AbbyDrive-2.0.1-stg.35-macos-universal.zip",
+      "sha256": "1879fa91e933e39e792ac4518099f3d47710ab964c1176bbd754e765b47fa986",
       "selfUpdate": true
     }
   },
