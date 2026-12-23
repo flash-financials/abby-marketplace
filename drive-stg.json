@@ -4,5 +4,17 @@
   "url": "https://download.stg.abby.am/drive/windows-x64/2.0.1-stg.34/AbbyDriveSetup-2.0.1-stg.34.exe",
   "sha256": "fd92a5e297e27af9dde95d30b9a1ed5fa190594005ada871ee1ec18545f0ec0a",
   "notes": "Abby Drive 2.0.1-stg.34",
+  "downloads": {
+    "darwin-arm64": {
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v2.0.1-stg.34/AbbyDrive-2.0.1-stg.34-macos-universal.zip",
+      "sha256": "7b90a68589617eafd35d763e591daacb82051913fde674c3b920fbe4b83a7549",
+      "selfUpdate": true
+    },
+    "darwin-amd64": {
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/drive-v2.0.1-stg.34/AbbyDrive-2.0.1-stg.34-macos-universal.zip",
+      "sha256": "7b90a68589617eafd35d763e591daacb82051913fde674c3b920fbe4b83a7549",
+      "selfUpdate": true
+    }
+  },
   "selfUpdate": true
 }
