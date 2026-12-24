@@ -1,0 +1,7 @@
+{
+  "name": "abby-stg",
+  "latest": "v2.0.0-stg.102",
+  "disabled": [],
+  "downloadBase": "https://github.com/flash-financials/abby-marketplace/releases/download",
+  "selfUpdate": true
+}
