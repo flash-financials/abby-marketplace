@@ -11,33 +11,33 @@
       "description": "Author Abby Apps and Reports — includes the Abby CLI; no separate CLI installation required — macOS (Apple Silicon)",
       "name": "abbycli-mac",
       "source": {
-        "sha256": "e103fae2782188333d377cd564fb5dd3eda43293c30cbfb184a094d26da03f53",
+        "sha256": "5a7540131e3339bb83d06ab0a4000a7858c731dc6bd52811869678019ce83e4b",
         "source": "archive",
-        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v2.0.0/abbycli-mac-plugin-2.0.0.zip"
+        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v2.0.3/abbycli-mac-plugin-2.0.3.zip"
       },
-      "version": "2.0.0"
+      "version": "2.0.3"
     },
     {
       "category": "development",
       "description": "Author Abby Apps and Reports — includes the Abby CLI; no separate CLI installation required — Linux (x64 + ARM64)",
       "name": "abbycli-linux",
       "source": {
-        "sha256": "5dce3876987e358e8f841e41ef22b7b1468138b00db81dd01400c45dffe5fa9b",
+        "sha256": "55edb00f976e5275c96b27c1e4a4d65d102896bc6d68539be1ec87816fdff3ad",
         "source": "archive",
-        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v2.0.0/abbycli-linux-plugin-2.0.0.zip"
+        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v2.0.3/abbycli-linux-plugin-2.0.3.zip"
       },
-      "version": "2.0.0"
+      "version": "2.0.3"
     },
     {
       "category": "development",
       "description": "Author Abby Apps and Reports — includes the Abby CLI; no separate CLI installation required — Windows (x64)",
       "name": "abbycli-windows",
       "source": {
-        "sha256": "bc2ff22878a84dfeaa571b5ff7b67e273fe1bd25ea18aa0f33caa27161920438",
+        "sha256": "98fbc77952221b941be292f70f1b4a616dd2dc14b47ea44fcdf84af816b02572",
         "source": "archive",
-        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v2.0.0/abbycli-windows-plugin-2.0.0.zip"
+        "url": "https://github.com/flash-financials/abby-marketplace/releases/download/v2.0.3/abbycli-windows-plugin-2.0.3.zip"
       },
-      "version": "2.0.0"
+      "version": "2.0.3"
     }
   ]
 }
