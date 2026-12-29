@@ -1,18 +1,18 @@
 {
   "name": "abby-drive-stg",
-  "version": "2.1.1-stg.46",
-  "url": "https://download.stg.abby.am/drive/windows-x64/2.1.1-stg.46/AbbyDriveSetup-2.1.1-stg.46.exe",
-  "sha256": "8396e1c5398f6cb2f5df9898026f6234598f050110bbd4921361964455a83472",
-  "notes": "Abby Drive 2.1.1-stg.46",
+  "version": "2.1.1-stg.47",
+  "url": "https://download.stg.abby.am/drive/windows-x64/2.1.1-stg.47/AbbyDriveSetup-2.1.1-stg.47.exe",
+  "sha256": "81f586eede12a9d452d4573c76b32b2935756fa0bdb8fe01a6a740b7b2bf063f",
+  "notes": "Abby Drive 2.1.1-stg.47",
   "downloads": {
     "darwin-arm64": {
-      "url": "https://download.stg.abby.am/drive/macos-universal/2.1.1-stg.46/AbbyDrive-2.1.1-stg.46-macos-universal.zip",
-      "sha256": "e2afdadd0006e91171eefd66715b06ac183e76105f342d47cf4083d1cd757241",
+      "url": "https://download.stg.abby.am/drive/macos-universal/2.1.1-stg.47/AbbyDrive-2.1.1-stg.47-macos-universal.zip",
+      "sha256": "48848c8c101dd4e7cb0a801e9aba7df03dae93aa091ec7abefb6dc9f248cc0ae",
       "selfUpdate": true
     },
     "darwin-amd64": {
-      "url": "https://download.stg.abby.am/drive/macos-universal/2.1.1-stg.46/AbbyDrive-2.1.1-stg.46-macos-universal.zip",
-      "sha256": "e2afdadd0006e91171eefd66715b06ac183e76105f342d47cf4083d1cd757241",
+      "url": "https://download.stg.abby.am/drive/macos-universal/2.1.1-stg.47/AbbyDrive-2.1.1-stg.47-macos-universal.zip",
+      "sha256": "48848c8c101dd4e7cb0a801e9aba7df03dae93aa091ec7abefb6dc9f248cc0ae",
       "selfUpdate": true
     }
   },
