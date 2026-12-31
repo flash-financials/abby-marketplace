@@ -4,5 +4,17 @@
   "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v2.1.1-stg.32/AbbyStudioSetup-2.1.1-stg.32.exe",
   "sha256": "acd2c77c6572f9c236dc4d9b5a3a5ec04e5ba4b3143b6e063f39d68e599950a6",
   "notes": "Abby Studio 2.1.1-stg.32",
+  "downloads": {
+    "darwin-arm64": {
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v2.1.1-stg.32/AbbyStudio-2.1.1-stg.32-macos-arm64.zip",
+      "sha256": "4b58204ad85af296c95a1923b8f8cfa8cd30b886d0792bac4d1f9cec1f650dfd",
+      "selfUpdate": true
+    },
+    "darwin-amd64": {
+      "url": "https://github.com/flash-financials/abby-marketplace/releases/download/studio-v2.1.1-stg.32/AbbyStudio-2.1.1-stg.32-macos-x64.zip",
+      "sha256": "0e9b6866a9d1939c69e3a13eeb73ece92c54f9830233fe81f802724ecb619a9a",
+      "selfUpdate": true
+    }
+  },
   "selfUpdate": true
 }
